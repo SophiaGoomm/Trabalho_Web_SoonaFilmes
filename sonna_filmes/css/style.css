@@ -1,0 +1,742 @@
+.inter {
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  margin: 0;
+  color: #f0f0f0;
+  background-color: rgb(5, 11, 24);
+}
+
+/* mexendo na imagem com a logo eu fiz a imagem no canva primeiro e coloquei aqui */
+.topo {
+  width: 100%;
+}
+
+.topo img {
+  width: 100%;
+  display: block;
+}
+
+/* barra de navegação */
+
+.caixa-principal {
+  display: flex;
+}
+
+.barra-nav {
+  width: 250px;
+  min-height: 100vh;
+  background-color: rgb(3, 8, 19);
+}
+
+.barra-nav ul {
+  list-style: none;
+  padding: 40px;
+}
+
+.barra-nav li {
+  margin-bottom: 40px;
+}
+
+.barra-nav a {
+  font-family: "Inter", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  text-decoration: none;
+  color: #f0f0f0;
+}
+
+.barra-nav a:hover {
+  color: #666;
+}
+
+/* mexendo no meio do negocio */
+
+.conteudo-centro {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 70vh;
+  margin: auto;
+}
+
+.sobre-empresa {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  max-width: 900px;
+}
+
+.sobre-empresa img {
+  width: 250px; /* diminui a imagem */
+  height: auto;
+}
+
+.texto-empresa {
+  max-width: 500px;
+}
+
+.texto-empresa h2 {
+  font-family: "Inter", sans-serif;
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.texto-empresa p {
+  font-family: "Inter", sans-serif;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+/* mexendo no rodapé */
+.rodape {
+  text-align: center;
+  padding: 20px;
+  background-color: #222;
+  color: white;
+  font-family: "Inter", sans-serif;
+  font-size: 15px;
+}
+
+
+
+/* ------------------------------------------------------------------------ */
+
+/* pag dos filmes (obs: não só tem a parte do main porque só o main muda) */
+
+.conteudo-catalogo { /*arrumando o main dessa página */
+    padding: 20px;
+}
+
+/* barra do catálogo*/
+.menu-categorias {
+  display: flex;
+  gap: 15px;
+  padding: 20px;
+  margin-bottom: 40px;
+  background-color: #222;
+  border-radius: 10px;
+  margin-left: 200px; /* espaço da barra lateral */
+  margin-right: 200px;
+}
+
+.menu-categorias a {
+  margin-left: 100px;
+  text-decoration: none;
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  margin-left: 100px;
+}
+
+.menu-categorias a:hover {
+  background-color: #d4af37;
+  color: black;
+}
+
+.filmes {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 30px;
+  margin-left: 100px;
+}
+
+.filme {
+  text-align: center;
+}
+
+.filme img {
+  width: 120px;
+  height: 180px;
+  object-fit: cover;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.filme img:hover {
+  transform: scale(1.05);
+}
+
+.filme p {
+  margin-top: 10px;
+  font-family: "Inter", sans-serif;
+}
+
+/* ------------------------------------------------------------------------ */
+
+/* pag trailers */
+.trailers-main {
+    margin-left: 250px; /* espaço da barra lateral */
+    padding: 30px;
+}
+
+.trailer {
+    margin-bottom: 50px;
+}
+
+.trailer h2 {
+    font-family: 'Inter', sans-serif;
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.trailer video {
+    width: 100%;
+    max-width: 700px;
+    border: 2px solid #333;
+}
+
+/* --------------------------------------------------------------------------- */
+/* pag contatos */
+
+
+.contato-main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+.contato-box {
+    width: 700px;
+    background-color: #d9d9d9;
+    border: 6px solid #d0c2f1;
+    border-radius: 15px;
+    padding: 30px;
+    color: black;
+}
+
+.contato-box h2 {
+    font-family: "Inter", sans-serif;
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-family: "Inter", sans-serif;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #333;
+    border-radius: 8px;
+    font-family: "Inter", sans-serif;
+    box-sizing: border-box;
+}
+
+.form-group textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+.btn-container {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.btn-enviar {
+    background-color: #d0c2f1;
+    border: none;
+    border-radius: 20px;
+    padding: 12px 30px;
+    font-family: "Inter", sans-serif;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-enviar:hover {
+    background-color: #b8a3eb;
+    transform: scale(1.05);
+}
+
+/* -------------------------------------------------------------------------- */
+/* pag inicio */
+.tela-inicial {
+    margin: 0;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: rgb(5, 11, 24);
+
+    font-family: "Inter", sans-serif;
+}
+
+.login-caixa {
+    width: 450px;
+
+    background-color: rgb(3, 8, 19);
+
+    border: 3px solid #d4af37;
+    border-radius: 15px;
+
+    padding: 40px;
+
+    text-align: center;
+}
+
+.login-caixa img {
+    width: 120px;
+    margin-bottom: 15px;
+}
+
+.login-caixa h1 {
+    color: #f0f0f0;
+    margin-bottom: 30px;
+}
+
+.campo {
+    display: flex;
+    align-items: center;
+
+    margin-bottom: 20px;
+}
+
+.campo label {
+    width: 90px;
+
+    color: #f0f0f0;
+
+    font-weight: bold;
+}
+
+.campo input {
+    flex: 1;
+
+    padding: 10px;
+
+    border: none;
+    border-radius: 6px;
+}
+
+button {
+    background-color: #d4af37;
+
+    color: black;
+
+    border: none;
+    border-radius: 8px;
+
+    padding: 12px 25px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    margin-top: 10px;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+.links {
+    margin-top: 25px;
+
+    display: flex;
+    justify-content: center;
+
+    gap: 30px;
+}
+
+.links a {
+    color: #d4af37;
+
+    text-decoration: none;
+
+    font-weight: bold;
+}
+
+.links a:hover {
+    text-decoration: underline;
+}
+
+/* ------------------------------------------------------------------------ */
+/* página cadastro */
+
+.cadastro-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 0;
+}
+
+.cadastro-box {
+    width: 800px;
+    background-color: rgb(3, 8, 19);
+    border: 3px solid #d4af37;
+    border-radius: 15px;
+    padding: 35px;
+    color: #f0f0f0;
+    font-family: "Inter", sans-serif;
+}
+
+.cadastro-box h2 {
+    text-align: center;
+    color: #d4af37;
+    margin-bottom: 10px;
+}
+
+.cadastro-subtitulo {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #cccccc;
+}
+
+/* Campos */
+
+.campo-cadastro {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.campo-cadastro label {
+    width: 120px;
+    font-weight: bold;
+}
+
+.campo-cadastro input,
+.campo-cadastro select {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    font-family: "Inter", sans-serif;
+}
+
+/* Sexo */
+
+.sexo-box {
+    margin: 25px 0;
+    padding: 15px;
+    border: 1px solid #444;
+    border-radius: 10px;
+}
+
+.sexo-box h3 {
+    margin-top: 0;
+    color: #d4af37;
+}
+
+.sexo-box label {
+    margin-right: 20px;
+}
+
+/* Filmes favoritos */
+
+.preferencias-box {
+    margin: 25px 0;
+    padding: 20px;
+    border: 1px solid #444;
+    border-radius: 10px;
+}
+
+.preferencias-box h3 {
+    margin-top: 0;
+    color: #d4af37;
+}
+
+.preferencias-box label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+/* Botões */
+
+.botoes-cadastro {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.botoes-cadastro button {
+    background-color: #d4af37;
+    color: black;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 25px;
+    font-family: "Inter", sans-serif;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.botoes-cadastro button:hover {
+    transform: scale(1.05);
+}
+
+/* Link voltar */
+
+.voltar-login {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.voltar-login a {
+    color: #d4af37;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.voltar-login a:hover {
+    text-decoration: underline;
+}
+
+/* ------------------------------------------------------------------------ */
+/* página sobre */
+
+.sobre-main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 40px;
+
+    min-height: 70vh;
+}
+
+.sobre-main h1 {
+    font-family: "Inter", sans-serif;
+    color: #d4af37;
+
+    margin-bottom: 40px;
+}
+
+.integrante {
+    display: flex;
+    align-items: center;
+
+    gap: 30px;
+
+    background-color: rgb(3, 8, 19);
+
+    border: 2px solid #d4af37;
+    border-radius: 15px;
+
+    padding: 25px;
+
+    width: 700px;
+
+    margin-bottom: 30px;
+}
+
+.integrante img {
+    width: 150px;
+    height: 150px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border: 3px solid #d4af37;
+}
+
+.info-integrante {
+    font-family: "Inter", sans-serif;
+}
+
+.info-integrante h2 {
+    color: #d4af37;
+
+    margin-bottom: 15px;
+}
+
+.info-integrante p {
+    margin: 8px 0;
+}
+
+/* ------------------------------------------------------------------------ */
+/* página filme individual */
+
+.filme-main {
+    padding: 40px;
+}
+
+.topo-filme {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 40px;
+
+    margin-bottom: 40px;
+}
+
+.banner-filme img {
+    width: 350px;
+
+    border-radius: 15px;
+
+    border: 3px solid #d4af37;
+
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+}
+
+.info-filme {
+    max-width: 500px;
+
+    font-family: "Inter", sans-serif;
+}
+
+.info-filme h1 {
+    color: #d4af37;
+
+    margin-top: 0;
+
+    margin-bottom: 25px;
+}
+
+.info-filme p {
+    font-size: 1.1rem;
+
+    margin-bottom: 15px;
+}
+
+.sinopse {
+    max-width: 900px;
+
+    margin: 0 auto;
+
+    font-family: "Inter", sans-serif;
+}
+
+.sinopse h2 {
+    color: #d4af37;
+
+    margin-bottom: 15px;
+}
+
+.sinopse p {
+    line-height: 1.8;
+}
+
+/* desnecessário é só para deixar a classificação bonitinha  */
+.livre {
+    background-color: #00a651;
+}
+.c10 {
+    background-color: #0099ff;
+}
+.c12 {
+    background-color: #f2c200;
+}
+.c14 {
+    background-color: #ff8c00;
+}
+.c16 {
+    background-color: #e53935;
+}
+.c18 {
+    background-color: #000000;
+}
+.classificacao {
+    display: inline-block;
+
+    width: 35px;
+    height: 35px;
+
+    text-align: center;
+    line-height: 35px;
+
+    border-radius: 8px;
+
+    color: white;
+    font-weight: bold;
+}
+
+/* ------------------------------------------------------------------------ */
+/* página trilhas sonoras */
+
+.trilhas-main {
+    padding: 40px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    margin: auto;
+}
+
+.trilhas-main h1 {
+    text-align: center;
+
+    color: #d4af37;
+
+    font-family: "Inter", sans-serif;
+
+    margin-bottom: 50px;
+}
+
+.trilha-card {
+    display: flex;
+
+    gap: 30px;
+
+    align-items: center;
+
+    max-width: 900px;
+
+    margin: 0 auto 40px auto;
+
+    background-color: rgb(3, 8, 19);
+
+    border: 2px solid #d4af37;
+
+    border-radius: 15px;
+
+    padding: 25px;
+
+    transition: 0.3s;
+}
+
+.trilha-card:hover {
+    transform: scale(1.02);
+
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.25);
+}
+
+.trilha-card img {
+    width: 250px;
+
+    border-radius: 10px;
+}
+
+.trilha-info {
+    font-family: "Inter", sans-serif;
+}
+
+.trilha-info h2 {
+    color: #d4af37;
+
+    margin-top: 0;
+}
+
+.trilha-info h3 {
+    margin-bottom: 20px;
+
+    color: #f0f0f0;
+}
+
+.trilha-info p {
+    margin: 8px 0;
+}
